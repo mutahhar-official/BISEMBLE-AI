@@ -1,10 +1,12 @@
-# 🤖 Decivra AI
+# 🤖 Bi-Quad AI
 
 ### Multi-Agent Business Intelligence & Decision Support System
 
-**Decivra AI** is an AI-powered multi-agent workflow designed to transform business data into meaningful insights, identify potential risks, generate strategic recommendations, and support better business decisions.
+**Bi-Quad AI** is an AI-powered multi-agent workflow designed to transform business data into meaningful insights, identify potential risks, generate strategic recommendations, and support better business decisions.
 
-Decivra uses specialized AI agents that work together in a structured procedure
+Bi-Quad uses four specialized AI agents that collectively analyze a business problem, distribute responsibilities across different stages, and work together to generate a structured final report.
+
+Bi-Quad uses following mentioned specialized AI agents that work together in a structured procedure.
 
 ---
 
@@ -31,7 +33,8 @@ Produce a final decision-oriented response.
                     │    Business Input    │
                     │                      │
                     │ • Business Question  │
-                    │ • Business Data      │
+                    │ • Business Data      |
+                    │ • File Upload        |
                     └──────────┬───────────┘
                                │
                                ▼
@@ -96,15 +99,15 @@ Produce a final decision-oriented response.
 
 ---
 
-## 🌟 Why Choose Decivra?
+## 🌟 Why Choose Bi-Quad?
 
-Unlike a traditional AI chatbot that simply generates a response, Decivra divides the business problem into specialized stages.
+Unlike a traditional AI chatbot that simply generates a response, Bi-Quad divides the business problem into specialized stages.
 
 **Instead of:**
 
 `Question → AI → Answer`
 
-**Decivra uses:**
+**Bi-Quad uses:**
 
 `Business Data → Analysis → Risk → Strategy → Decision → Action Plan`
 
