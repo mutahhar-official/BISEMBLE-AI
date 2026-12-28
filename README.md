@@ -1,4 +1,4 @@
-# 🤖 Bi-Quad AI
+# 🤖 BI-QUAD AI
 
 ### Multi-Agent Business Intelligence & Decision Support System
 
