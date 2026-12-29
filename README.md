@@ -1,12 +1,12 @@
-# 🤖 BI-QUAD AI
+# 🤖 BISEMBLE AI
 
 ### Multi-Agent Business Intelligence & Decision Support System
 
-**Bi-Quad AI** is an AI-powered multi-agent workflow designed to transform business data into meaningful insights, identify potential risks, generate strategic recommendations, and support better business decisions.
+**BISEMBLE AI** is an AI-powered multi-agent workflow designed to transform business data into meaningful insights, identify potential risks, generate strategic recommendations, and support better business decisions.
 
-Bi-Quad uses four specialized AI agents that collectively analyze a business problem, distribute responsibilities across different stages, and work together to generate a structured final report.
+BISEMBLE uses four specialized AI agents that collectively analyze a business problem, distribute responsibilities across different stages, and work together to generate a structured final report.
 
-Bi-Quad uses following mentioned specialized AI agents that work together in a structured procedure.
+BISEMBLE uses following mentioned specialized AI agents that work together in a structured procedure.
 
 ---
 
@@ -99,7 +99,7 @@ Produce a final decision-oriented response.
 
 ---
 
-## 🌟 Why Choose Bi-Quad?
+## 🌟 Why Choose BISEMBLE?
 
 Unlike a traditional AI chatbot that simply generates a response, Bi-Quad divides the business problem into specialized stages.
 
@@ -107,7 +107,7 @@ Unlike a traditional AI chatbot that simply generates a response, Bi-Quad divide
 
 `Question → AI → Answer`
 
-**Bi-Quad uses:**
+**BISEMBLE uses:**
 
 `Business Data → Analysis → Risk → Strategy → Decision → Action Plan`
 
