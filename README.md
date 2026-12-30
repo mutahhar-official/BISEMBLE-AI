@@ -115,6 +115,17 @@ This multi-agent approach provides a more structured way to analyze business sit
 
 ---
 
+## 💡 Name Meaning
+
+The name **BISEMBLE** is derived from two concepts:
+
+- **BI** — Represents **Business Intelligence**.
+- **SEMBLE** — Inspired by **Ensemble**, meaning a group of individual elements working together collectively.
+
+Together, **BISEMBLE** represents a collaborative Business Intelligence system where multiple specialized AI agents work together to analyze business problems, identify risks, develop strategies, and support informed decision-making.
+
+---
+
 ## 👨‍💻 Developer
 
 Developed by: **Muhammad Mutahhar Khan**
